@@ -5,6 +5,8 @@
 Sou estudante de Ciência da Computação na Estácio de Sá e estou explorando as áreas de desenvolvimento, dados e cibersegurança. Tenho experiência prática em digitalização, indexação e gestão documental (GED).
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/angelwancok/)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-111827?style=for-the-badge&logo=internet-explorer&logoColor=white](https://img.shields.io/badge/Portf%C3%B3lio-111827?style=for-the-badge&logo=internet-explorer&logoColor=white))]([https://www.linkedin.com/in/angelwancok/](https://angel-wancok-portfolio.vercel.app/))
+[![Baixar Currículo](https://img.shields.io/badge/Baixar%20Curr%C3%ADculo-0A66C2?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/angelwancok/angelwancok/raw/main/Curriculo-Angel-Monteiro-Wancok-Cruz.pdf?raw=1)
 [![E-mail](https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:wancokctt@gmail.com)
 
 ## Habilidades
@@ -33,30 +35,3 @@ Sou estudante de Ciência da Computação na Estácio de Sá e estou explorando 
 
 ![GIMP](https://img.shields.io/badge/GIMP-5C5543?style=for-the-badge&logo=gimp&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
-## 🐥 Quack Day
-
-Protótipo de aplicativo mobile para registrar emoções, criado no Figma em equipe, com amigos da faculdade.
-
-<p align="center">
-  <a href="https://www.figma.com/proto/uV72sfJOUrQy2dDDvaujL9/Quack-Day?node-id=154-66&amp;scaling=scale-down&amp;content-scaling=fixed&amp;page-id=610%3A615&amp;starting-point-node-id=266%3A881"><img src="quackday.gif" alt="Telas do aplicativo Quack Day" width="280"></a>
-</p>
-
-<p align="center">
-  <a href="https://www.figma.com/proto/uV72sfJOUrQy2dDDvaujL9/Quack-Day?node-id=154-66&amp;scaling=scale-down&amp;content-scaling=fixed&amp;page-id=610%3A615&amp;starting-point-node-id=266%3A881"><img src="https://img.shields.io/badge/Testar%20prot%C3%B3tipo-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Testar protótipo no Figma"></a>
-  <a href="https://www.behance.net/gallery/229663443/Quack-Day"><img src="https://img.shields.io/badge/Ver%20no%20Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Ver no Behance"></a>
-</p>
-
-## Projetos
-
-### Consultoria Online Fitness
-*Iniciado em fevereiro/2026 · Encerrado · Iniciativa própria*
-
-- Desenvolvimento de uma plataforma web responsiva com HTML, CSS e JavaScript para apresentar os serviços e captar clientes
-- Criação e análise de dashboards em Power BI e Excel para acompanhar vendas e desempenho
-- Atendimento ao cliente, gestão de leads e otimização do funil de vendas
-
-## 📄 Currículo
-
-<p align="center">
-  <a href="https://github.com/angelwancok/angelwancok/raw/main/Curriculo_TI.pdf"><img src="https://img.shields.io/badge/Baixar-0A66C2?style=for-the-badge" alt="Baixar currículo de TI"></a>
-</p>
