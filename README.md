@@ -46,7 +46,7 @@ Protótipo de aplicativo mobile para registrar emoções, criado no Figma em equ
   <a href="https://www.behance.net/gallery/229663443/Quack-Day"><img src="https://img.shields.io/badge/Ver%20no%20Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Ver no Behance"></a>
 </p>
 
-## Projeto
+## Projetos
 
 ### Consultoria Online Fitness
 *Iniciado em fevereiro/2026 · Encerrado · Iniciativa própria*
