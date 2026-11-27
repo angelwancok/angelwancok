@@ -7,7 +7,7 @@ Sou estudante de Ciência da Computação na Estácio de Sá e estou explorando 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/angelwancok/)
 [![E-mail](https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:wancokctt@gmail.com)
 
-## 🛠️ Habilidades
+## Habilidades
 
 **Linguagens:**
 
@@ -46,7 +46,7 @@ Protótipo de aplicativo mobile para registrar emoções, criado no Figma em equ
   <a href="https://www.behance.net/gallery/229663443/Quack-Day"><img src="https://img.shields.io/badge/Ver%20no%20Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Ver no Behance"></a>
 </p>
 
-## 🚀 Projeto
+## Projeto
 
 ### Consultoria Online Fitness
 *Iniciado em fevereiro/2026 · Encerrado · Iniciativa própria*
