@@ -5,7 +5,7 @@
 Sou estudante de Ciência da Computação na Estácio de Sá e estou explorando as áreas de desenvolvimento, dados e cibersegurança. Tenho experiência prática em digitalização, indexação e gestão documental (GED).
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/angelwancok/)
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-111827?style=for-the-badge&logo=internet-explorer&logoColor=white](https://img.shields.io/badge/Portf%C3%B3lio-111827?style=for-the-badge&logo=internet-explorer&logoColor=white))]([https://www.linkedin.com/in/angelwancok/](https://angel-wancok-portfolio.vercel.app/))
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-111827?style=for-the-badge&logo=internet-explorer&logoColor=white](https://angel-wancok-portfolio.vercel.app/))]([https://www.linkedin.com/in/angelwancok/](https://angel-wancok-portfolio.vercel.app/))
 [![Baixar Currículo](https://img.shields.io/badge/Baixar%20Curr%C3%ADculo-0A66C2?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/angelwancok/angelwancok/raw/main/Curriculo-Angel-Monteiro-Wancok-Cruz.pdf?raw=1)
 [![E-mail](https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:wancokctt@gmail.com)
 
